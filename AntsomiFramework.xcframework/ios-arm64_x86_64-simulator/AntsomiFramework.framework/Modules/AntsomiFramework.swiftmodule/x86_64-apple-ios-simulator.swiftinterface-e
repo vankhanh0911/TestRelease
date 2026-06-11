@@ -1769,6 +1769,9 @@ public struct GamificationGame : Swift.Codable {
     get
   }
   #endif
+  public var shouldShowCloseButton: Swift.Bool {
+    get
+  }
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
