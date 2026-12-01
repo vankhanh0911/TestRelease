@@ -394,6 +394,22 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, strong) Antsomi * _Nonnull sha
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
+@class UNNotification;
+@interface Antsomi (SWIFT_EXTENSION(AntsomiFramework))
+/// Called on the main thread with the raw APNs <code>userInfo</code> when an Antsomi push arrives
+/// while the app process is running: presented in the foreground (<code>willPresent</code>) or
+/// delivered to <code>application(_:didReceiveRemoteNotification:fetchCompletionHandler:)</code>
+/// (silent / content-available). iOS does not run app code for a push received while the
+/// app is killed. For taps use <code>setNotificationCallback</code>.
+- (void)setReceivedNotificationHandler:(void (^ _Nonnull)(NSDictionary<NSString *, id> * _Nonnull))handler;
+/// Manual integration when method swizzling is disabled (<code>ANTSOMI_DISABLE_METHOD_SWIZZLE</code>):
+/// call from <code>userNotificationCenter(_:willPresent:withCompletionHandler:)</code>.
+- (void)handleNotificationWillPresent:(UNNotification * _Nonnull)notification;
+/// Manual integration when method swizzling is disabled: call from
+/// <code>application(_:didReceiveRemoteNotification:fetchCompletionHandler:)</code>.
+- (void)handleRemoteNotificationReceived:(NSDictionary * _Nonnull)userInfo;
+@end
+
 @class UNNotificationRequest;
 @class UNNotificationContent;
 SWIFT_CLASS("_TtC16AntsomiFramework26AntsomiNotificationService")
@@ -404,7 +420,6 @@ SWIFT_CLASS("_TtC16AntsomiFramework26AntsomiNotificationService")
 @end
 
 @class UNUserNotificationCenter;
-@class UNNotification;
 @class UNNotificationResponse;
 SWIFT_CLASS("_TtC16AntsomiFramework31AntsomiUNUserNotificationCenter")
 @interface AntsomiUNUserNotificationCenter : UIResponder <UIApplicationDelegate, UNUserNotificationCenterDelegate>
@@ -940,7 +955,11 @@ SWIFT_CLASS_NAMED("_objc_VerificationResult")
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
+SWIFT_EXTERN void AntsomiNotificationWillPresent(UNNotification * _Nonnull notification) SWIFT_NOEXCEPT;
+
 SWIFT_EXTERN void AntsomiRegisterForRemoteNotifications(NSData * _Nonnull deviceToken) SWIFT_NOEXCEPT;
+
+SWIFT_EXTERN void AntsomiRemoteNotificationReceived(NSDictionary * _Nonnull userInfo) SWIFT_NOEXCEPT;
 
 SWIFT_EXTERN void AntsomiStoreLastDeeplink(char const * _Nonnull cstr) SWIFT_NOEXCEPT;
 
@@ -1352,6 +1371,22 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, strong) Antsomi * _Nonnull sha
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
 @end
 
+@class UNNotification;
+@interface Antsomi (SWIFT_EXTENSION(AntsomiFramework))
+/// Called on the main thread with the raw APNs <code>userInfo</code> when an Antsomi push arrives
+/// while the app process is running: presented in the foreground (<code>willPresent</code>) or
+/// delivered to <code>application(_:didReceiveRemoteNotification:fetchCompletionHandler:)</code>
+/// (silent / content-available). iOS does not run app code for a push received while the
+/// app is killed. For taps use <code>setNotificationCallback</code>.
+- (void)setReceivedNotificationHandler:(void (^ _Nonnull)(NSDictionary<NSString *, id> * _Nonnull))handler;
+/// Manual integration when method swizzling is disabled (<code>ANTSOMI_DISABLE_METHOD_SWIZZLE</code>):
+/// call from <code>userNotificationCenter(_:willPresent:withCompletionHandler:)</code>.
+- (void)handleNotificationWillPresent:(UNNotification * _Nonnull)notification;
+/// Manual integration when method swizzling is disabled: call from
+/// <code>application(_:didReceiveRemoteNotification:fetchCompletionHandler:)</code>.
+- (void)handleRemoteNotificationReceived:(NSDictionary * _Nonnull)userInfo;
+@end
+
 @class UNNotificationRequest;
 @class UNNotificationContent;
 SWIFT_CLASS("_TtC16AntsomiFramework26AntsomiNotificationService")
@@ -1362,7 +1397,6 @@ SWIFT_CLASS("_TtC16AntsomiFramework26AntsomiNotificationService")
 @end
 
 @class UNUserNotificationCenter;
-@class UNNotification;
 @class UNNotificationResponse;
 SWIFT_CLASS("_TtC16AntsomiFramework31AntsomiUNUserNotificationCenter")
 @interface AntsomiUNUserNotificationCenter : UIResponder <UIApplicationDelegate, UNUserNotificationCenterDelegate>
@@ -1898,7 +1932,11 @@ SWIFT_CLASS_NAMED("_objc_VerificationResult")
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
 
+SWIFT_EXTERN void AntsomiNotificationWillPresent(UNNotification * _Nonnull notification) SWIFT_NOEXCEPT;
+
 SWIFT_EXTERN void AntsomiRegisterForRemoteNotifications(NSData * _Nonnull deviceToken) SWIFT_NOEXCEPT;
+
+SWIFT_EXTERN void AntsomiRemoteNotificationReceived(NSDictionary * _Nonnull userInfo) SWIFT_NOEXCEPT;
 
 SWIFT_EXTERN void AntsomiStoreLastDeeplink(char const * _Nonnull cstr) SWIFT_NOEXCEPT;
 

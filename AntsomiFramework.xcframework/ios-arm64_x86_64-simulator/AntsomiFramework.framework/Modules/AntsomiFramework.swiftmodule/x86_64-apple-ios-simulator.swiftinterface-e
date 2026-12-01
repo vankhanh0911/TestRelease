@@ -1453,6 +1453,15 @@ public struct ReaderSegment : Swift.Codable {
   @objc func parseEngineBinaryData(_ data: Foundation.Data)
   @objc func engineDidWebsocketUpgrade(headers: [Swift.String : Swift.String])
 }
+extension AntsomiFramework.Antsomi {
+  @objc dynamic public func setReceivedNotificationHandler(_ handler: @escaping ([Swift.String : Any]) -> Swift.Void)
+  @objc dynamic public func handleNotificationWillPresent(_ notification: UserNotifications.UNNotification)
+  @objc dynamic public func handleRemoteNotificationReceived(_ userInfo: [Swift.AnyHashable : Any])
+}
+@_cdecl("AntsomiNotificationWillPresent")
+public func AntsomiNotificationWillPresent(_ notification: UserNotifications.UNNotification)
+@_cdecl("AntsomiRemoteNotificationReceived")
+public func AntsomiRemoteNotificationReceived(_ userInfo: Foundation.NSDictionary)
 public struct SocketEventHandler {
   public let event: Swift.String
   public let id: Foundation.UUID
