@@ -29,6 +29,11 @@ void AntsomiInstallSDKNotificationDelegate(id<UNUserNotificationCenterDelegate> 
 NSDictionary *_Nullable AntsomiLaunchOptionsAddingPushDeeplink(
     NSDictionary *_Nullable launchOptions, BOOL reactNativeApp);
 
+/// Internal: adds the URL from a scene's push response to React Native's launch options.
+/// An existing URL or activity takes precedence over the push.
+NSDictionary *_Nullable AntsomiSceneLaunchOptionsAddingPushDeeplink(
+    NSDictionary *_Nullable launchOptions, NSDictionary *_Nullable push);
+
 #ifdef __cplusplus
 }
 #endif
