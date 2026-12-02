@@ -13,6 +13,23 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "AntsomiFramework"
+      },
+      {
+        "kind": "Import",
         "name": "Dispatch",
         "printedName": "Dispatch",
         "declKind": "Import",
@@ -35783,10 +35800,7 @@
         "name": "WebKit",
         "printedName": "WebKit",
         "declKind": "Import",
-        "moduleName": "AntsomiFramework",
-        "declAttributes": [
-          "RawDocComment"
-        ]
+        "moduleName": "AntsomiFramework"
       },
       {
         "kind": "Import",
@@ -63104,6 +63118,55 @@
   },
   "ConstValues": [
     {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplateCodeMode.swift",
+      "kind": "BooleanLiteral",
+      "offset": 987,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplatePresentation.swift",
+      "kind": "Array",
+      "offset": 435,
+      "length": 21,
+      "value": "[\"mt.Campaign.ready\"]"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplatePresentation.swift",
+      "kind": "FloatLiteral",
+      "offset": 1279,
+      "length": 4,
+      "value": "10.0"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplatePresentation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1314,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplatePresentation.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1352,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplatePresentation.swift",
+      "kind": "FloatLiteral",
+      "offset": 2844,
+      "length": 3,
+      "value": "0.2"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/TemplatePresentation.swift",
+      "kind": "StringLiteral",
+      "offset": 2881,
+      "length": 14,
+      "value": "\"eventHandler\""
+    },
+    {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/PushTemplate\/NotificationProperties.swift",
       "kind": "StringLiteral",
       "offset": 1110,
@@ -63508,6 +63571,13 @@
       "offset": 5575,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/Template.swift",
+      "kind": "BooleanLiteral",
+      "offset": 652,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/code\/swift\/socket.io-client-swift\/Source\/SocketIO\/Ack\/SocketAckManager.swift",
@@ -64406,6 +64476,13 @@
       "value": "[\"wss\", \"https\"]"
     },
     {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/AntsomiUNUserNotificationCenter.swift",
+      "kind": "Dictionary",
+      "offset": 4847,
+      "length": 214,
+      "value": "[(\"simple_image_carousel\", \"image_clicked\"), (\"rating\", \"url_clicked\"), (\"stylized_basic\", \"url_clicked\"), (\"basic_notification\", \"url_clicked\"), (\"small_image\", \"url_clicked\")]"
+    },
+    {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/StarScream\/Framer\/FrameCollector.swift",
       "kind": "IntegerLiteral",
       "offset": 1394,
@@ -64543,7 +64620,7 @@
       "kind": "StringLiteral",
       "offset": 2152,
       "length": 8,
-      "value": "\"1.1.93\""
+      "value": "\"1.1.94\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
@@ -64877,42 +64954,42 @@
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
       "kind": "IntegerLiteral",
-      "offset": 14295,
+      "offset": 15751,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
       "kind": "IntegerLiteral",
-      "offset": 14300,
+      "offset": 15756,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
       "kind": "StringLiteral",
-      "offset": 26283,
+      "offset": 27889,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
       "kind": "StringLiteral",
-      "offset": 26302,
+      "offset": 27908,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
       "kind": "StringLiteral",
-      "offset": 30400,
+      "offset": 32006,
       "length": 12,
       "value": "\"production\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
       "kind": "StringLiteral",
-      "offset": 35617,
+      "offset": 37223,
       "length": 2,
       "value": "\"\""
     },
@@ -65380,17 +65457,52 @@
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupCodeMode.swift",
+      "kind": "BooleanLiteral",
+      "offset": 552,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupCodeMode.swift",
+      "kind": "BooleanLiteral",
+      "offset": 585,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupView.swift",
       "kind": "StringLiteral",
-      "offset": 431,
+      "offset": 319,
+      "length": 64,
+      "value": "\"https:\/\/st-media-template.antsomi.com\/html\/antsomi-mobile.html\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 411,
+      "length": 6,
+      "value": "\"2234\""
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupView.swift",
+      "kind": "StringLiteral",
+      "offset": 558,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupView.swift",
-      "kind": "StringLiteral",
-      "offset": 517,
-      "length": 2,
-      "value": "\"\""
+      "kind": "BooleanLiteral",
+      "offset": 595,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/ViewController\/CustomPopupView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 628,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/StarScream\/Security\/Security.swift",
