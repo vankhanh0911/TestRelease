@@ -18,6 +18,17 @@ BOOL AntsomiDeeplinkConsumeIfFirst(NSString *token);
 /// delegate and makes sure the SDK proxy owns UNUserNotificationCenter.delegate.
 void AntsomiInstallSDKNotificationDelegate(id<UNUserNotificationCenterDelegate> _Nullable delegate);
 
+/// React Native cold start from an Antsomi push tap: returns launchOptions with the push's
+/// deeplink as UIApplicationLaunchOptionsURLKey, so React Native's Linking.getInitialURL()
+/// (and expo-linking) return it however long JS takes to load. The SDK applies this to the
+/// AppDelegate's application:didFinishLaunchingWithOptions: automatically; apps that disable
+/// method swizzling call it themselves and pass the result to React Native. Returns
+/// launchOptions unchanged when there is nothing to add (not React Native, not launched from
+/// an Antsomi push with a link and push id, a launch URL already present, or link opening
+/// turned off).
+NSDictionary *_Nullable AntsomiLaunchOptionsAddingPushDeeplink(
+    NSDictionary *_Nullable launchOptions, BOOL reactNativeApp);
+
 #ifdef __cplusplus
 }
 #endif

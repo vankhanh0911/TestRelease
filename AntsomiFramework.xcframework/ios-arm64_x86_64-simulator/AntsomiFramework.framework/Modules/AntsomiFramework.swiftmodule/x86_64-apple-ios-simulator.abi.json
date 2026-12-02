@@ -64478,7 +64478,7 @@
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/AntsomiUNUserNotificationCenter.swift",
       "kind": "Dictionary",
-      "offset": 4847,
+      "offset": 5066,
       "length": 214,
       "value": "[(\"simple_image_carousel\", \"image_clicked\"), (\"rating\", \"url_clicked\"), (\"stylized_basic\", \"url_clicked\"), (\"basic_notification\", \"url_clicked\"), (\"small_image\", \"url_clicked\")]"
     },
@@ -64620,7 +64620,7 @@
       "kind": "StringLiteral",
       "offset": 2152,
       "length": 8,
-      "value": "\"1.1.94\""
+      "value": "\"1.1.95\""
     },
     {
       "filePath": "\/Users\/khanhhuynhvan\/workspace\/source\/at.iossdkframework\/AntsomiFramework\/Antsomi\/Antsomi.swift",
